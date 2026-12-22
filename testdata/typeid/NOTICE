@@ -1,0 +1,6 @@
+valid.json and invalid.json are the unmodified test vectors of the TypeID
+specification, version 0.3.0, from the spec directory of
+https://github.com/jetify-com/typeid at commit
+cb20c6eeb4bc6e5a115fceffcbb22f331d4033f8. They are licensed under the Apache
+License, Version 2.0, in the LICENSE file next to this one, and are used only
+by the tests.
