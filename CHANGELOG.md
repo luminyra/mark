@@ -6,6 +6,10 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-23
+
+Released as `v0.1.0`.
+
 ### Added
 
 - `ID[K]`, a UUID with a `Kind` that is part of the Go type and of the text, such as `pay_01h455vb4pex5vsknk084sn02q`. `New` makes time-ordered IDs from version 7 UUIDs, `Parse` is strict and tells an ID of another kind (`ErrPrefix`) from malformed text (`ErrSyntax`), and `FromUUID` and `ID.UUID` convert. IDs implement the text, JSON and `database/sql` interfaces; the zero ID means no ID and is stored as NULL.

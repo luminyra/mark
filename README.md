@@ -42,10 +42,8 @@ The reference implementation [typeid-go](https://github.com/jetify-com/typeid-go
 ## Install
 
 ```sh
-go get github.com/luminyra/mark@main
+go get github.com/luminyra/mark
 ```
-
-There is no released version yet, so this installs the latest commit of the main branch, and the API may still change.
 
 Requires Go 1.27 or later. mark imports only the standard library.
 
