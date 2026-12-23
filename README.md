@@ -1,3 +1,5 @@
+<img align="right" src="https://images.luminyra.dev/luminyra/github/mark/logo-v6.webp" alt="A teal tag with a red cord." width="96" height="96">
+
 # mark
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/luminyra/mark.svg)](https://pkg.go.dev/github.com/luminyra/mark)
@@ -11,6 +13,8 @@ mark makes and reads the identifiers that people and other systems see: the ID i
 - **Codes to type.** Short random codes such as `7ZQK-M3XA`, with a known number of random bits. Reading them forgives case, spaces, hyphens and the letters people mistake for digits; an optional check symbol catches typing errors.
 - **Scrambled integers.** Turn the sequential IDs 1, 2, 3 into `283gd396d4a40`, `bt4wsc7v8jfk1`, `19a7hzv5mv5zy` and back under a key, with nothing to store, so that public IDs show neither how many there are nor which came first.
 - **Check digits.** Compute and verify Luhn and Verhoeff digits.
+
+<p align="center"><img src="https://images.luminyra.dev/luminyra/github/mark/cover.webp" alt="A teal identification tag hangs from a parcel by a red cord." width="640"></p>
 
 ## Contents
 
@@ -106,6 +110,8 @@ bt4wsc7v8jfk1 2
 19a7hzv5mv5zy 3
 202612239 <nil> mark: check digit or symbol does not match
 ```
+
+<a href="https://images.luminyra.dev/luminyra/github/mark/demo.webp"><img src="https://images.luminyra.dev/luminyra/github/mark/demo.webp" alt="The pickup code 7zqk m3xo becomes 7ZQK-M3X0. The last letter o is read as zero." width="960"></a>
 
 ## Common tasks
 
